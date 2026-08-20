@@ -9,7 +9,7 @@ I enjoy troubleshooting computers, working with Linux and Windows systems, build
 **Operating Systems**
 
 - Linux — Arch Linux, Fedora, Debian, openSUSE
-- Windows 7, 10, and 11
+- Windows 11
 - Linux system administration and troubleshooting
 - CLI and shell-based system management
 
