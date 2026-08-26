@@ -1,6 +1,6 @@
 # Hi, I'm Larry 👋
 
-I'm an **IT and cybersecurity professional in training**, **CompTIA A+ certified**, and a **U.S. Air Force veteran** transitioning into the IT field.
+I'm an **IT and cybersecurity professional in training**, **CompTIA A+ and Network+ certified**, and a **U.S. Air Force veteran** transitioning into the IT field.
 
 I enjoy troubleshooting computers, working with Linux and Windows systems, building networks, and developing software that helps me learn more about how technology works. I'm currently expanding my knowledge in **networking, system administration, cybersecurity, and software development** while working toward additional CompTIA certifications.
 
@@ -46,7 +46,7 @@ I enjoy troubleshooting computers, working with Linux and Windows systems, build
 ## 📚 Certifications & Education
 
 - ✅ **CompTIA A+**
-- 📖 CompTIA Network+ — In Progress
+- ✅ **CompTIA Network+**
 - 📖 CompTIA Security+ — In Progress
 - 📖 CompTIA CySA+ — Planned
 - 🎓 MyComputerCareer — Information Technology / Cybersecurity Training
