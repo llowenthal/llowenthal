@@ -156,9 +156,7 @@ My long-term goal is to combine my background in technical troubleshooting with 
 
 ## 📈 Currently Learning
 
-* CompTIA Network+
 * CompTIA Security+
-* Network administration
 * Cybersecurity fundamentals
 * Rust
 * Multiplayer networking
